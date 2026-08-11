@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>trans</title>
+         <style>
+            .l1{
+                display: inline;
+                width: 100px;
+                height: 100px;
+                padding: 5px;
+                margin: 2px;
+                border: 1px solid black;
+                 transition:2s ease-in-out;
+               
+             
+            }
+            .l2{
+                display: inline;
+                background-color: rgb(60, 255, 0);
+                width: 100px;
+                height: 100px;
+                padding: 5px;
+                margin: 2px;
+                border: 1px solid black;
+                transition: 2S ease-in;
+            }
+            body{
+            background:bisque; 
+            }
+            .l1:hover{
+                border: 4px solid rgb(8, 230, 255);
+                background-color: rgb(255, 0, 166);
+                color: black;
+            }
+            .l2:hover{
+                border: 4px solid rgb(5, 5, 5);
+                background-color: blueviolet;
+                color: black;
+            }
+            li{
+                cursor: pointer;
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+            <h1>Transition</h1>
+            <ul>
+                <li class="l1">Link Button</li>
+                <li class="l2">Link Button</li>
+            </ul>
+        </div>
+    </body>
+</html>
